@@ -20,6 +20,17 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wdth,wght@0,75..125,200..900;1,75..125,200..900&family=Geist+Mono:wght@400;500&display=swap"/>
   <link rel="stylesheet" href="/css/site.css?v=496f838d66"/>
+  <style>
+    .setgal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:.75rem;margin-top:2rem}
+    .setgal figure{position:relative;margin:0;overflow:hidden;border-radius:var(--radius,14px);border:1px solid var(--line);background:var(--c-well,#0a151c)}
+    .setgal img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+    .setgal figure:hover img{transform:scale(1.03)}
+    .setgal figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.2rem 1rem .85rem;font-size:.84rem;line-height:1.4;color:#eaf6fb;background:linear-gradient(180deg,transparent,rgba(3,8,12,.7) 35%,rgba(3,8,12,.94));text-shadow:0 1px 2px rgba(0,0,0,.6)}
+    .setgal figcaption b{display:block;font-family:var(--mono,monospace);font-weight:500;font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;color:var(--c-spark,#5fd6ff);margin-bottom:.2rem}
+    .sg-hero{grid-column:span 7;aspect-ratio:16/8}.sg-side{grid-column:span 5;aspect-ratio:16/8}
+    .sg-tall{grid-column:span 4;aspect-ratio:3/4}.sg-wide{grid-column:span 4;aspect-ratio:16/10}
+    @media (max-width:760px){.setgal{grid-template-columns:repeat(2,minmax(0,1fr))}.sg-hero,.sg-side{grid-column:span 2;aspect-ratio:16/9}.sg-tall{grid-column:span 1}.sg-tall.sg-3{grid-column:span 2;aspect-ratio:16/10}.sg-wide{grid-column:span 2;aspect-ratio:16/9}.setgal figcaption{font-size:.78rem;padding:1.6rem .75rem .65rem}}
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -72,7 +83,7 @@
           </div>
           <div class="panel__side">
             <p class="lede">Wilmington makes the movies; we’re building what comes next. AI can fake anything. D.C Alacrity captures the real thing (real places, real people, measured and filmed) and makes it interactive. We have released an interactive VR film and a free production platform, and we’re building the Experience Machine.</p>
-            <div class="btn-row"><a class="btn" href="/interest?project=investors">Request the deck</a> <a class="link" href="#pod">See the pod</a> <a class="link" href="#explore">Explore the possibilities</a></div>
+            <div class="btn-row"><a class="btn" href="/interest?project=investors">Request the deck</a> <a class="link" href="#pod">See the pod</a> <a class="link" href="#set">From the set</a> <a class="link" href="#explore">Explore the possibilities</a></div>
           </div>
         </div>
       </div>
@@ -119,6 +130,25 @@
           <p><b>Running the ship.</b> D.C Agwu runs the company, the software and the productions as Executive Producer &amp; Experience Architect.</p>
           <p><b>Spatial engineering.</b> Kian Miley, CTO, designs the VR software and the bridge from capture to experience.</p>
           <p><b>Direction + capture.</b> Tommy Bowers directs the multi-path stories. Tyler Beasley turns raw LiDAR scans of real places into usable worlds.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="set">
+      <div class="wrap">
+        <div class="head" data-rise>
+          <div><p class="eyebrow">From the set</p><h2>Not a deck. Work on the ground.</h2></div>
+          <p class="lede">Prize Pool VR, the first Open World Movie: walk anywhere in the story, choose by what you do, the story still lands. These are our own days on it: green screen planned on GIS maps, LiDAR captured with our scan team, the whole production run on Pure.</p>
+        </div>
+        <div class="setgal" data-rise>
+          <figure class="sg-hero"><img src="/assets/img/set-camera.webp" alt="Camera operator and crew filming on a green-screen stage" loading="lazy" decoding="async"><figcaption><b>Green-screen stage</b>Prize Pool VR on the stage, camera and crew in one live production.</figcaption></figure>
+          <figure class="sg-side"><img src="/assets/img/set-gis-plan.webp" alt="Shot paths drawn over a satellite map of the location on a monitor" loading="lazy" decoding="async"><figcaption><b>GIS planning</b>Every green-screen shot mapped to the real location before we roll.</figcaption></figure>
+          <figure class="sg-tall"><img src="/assets/img/set-greenscreen-take.webp" alt="Actor with a water blaster on a green-screen stage with crew around her" loading="lazy" decoding="async"><figcaption><b>The take</b>Cast, gimbal and boom on the green screen.</figcaption></figure>
+          <figure class="sg-tall"><img src="/assets/img/set-greenscreen-crew.webp" alt="Crew on ladders and at the camera on a green-screen stage" loading="lazy" decoding="async"><figcaption><b>The crew</b>Camera, sound and script supervision working the same scene.</figcaption></figure>
+          <figure class="sg-tall sg-3"><img src="/assets/img/set-greenscreen-boom.webp" alt="Boom operator and gimbal operator on the green screen" loading="lazy" decoding="async"><figcaption><b>Sound</b>Boom and camera lining up the next setup.</figcaption></figure>
+          <figure class="sg-wide"><img src="/assets/img/set-lidar-drone.webp" alt="LiDAR scanner mounted under a survey drone being prepared" loading="lazy" decoding="async"><figcaption><b>LiDAR capture</b>Prepping the LiDAR drone to scan the real location.</figcaption></figure>
+          <figure class="sg-wide"><img src="/assets/img/set-lidar-flight.webp" alt="Pilot flying the scan with the controller beside the gear" loading="lazy" decoding="async"><figcaption><b>In flight</b>Flying the scan that becomes the world behind the green screen.</figcaption></figure>
+          <figure class="sg-wide"><img src="/assets/img/set-lidar-log.webp" alt="Scan lead writing the field log beside a rugged laptop" loading="lazy" decoding="async"><figcaption><b>Field log</b>Logging the capture so post-processing knows every pass.</figcaption></figure>
         </div>
       </div>
     </section>
