@@ -462,6 +462,30 @@
     nav.addEventListener("mouseleave", function () { go(cur); });
     window.addEventListener("resize", function () { go(cur); });
   }
+  /* the nav reads what is under it: dark glass over photos and plates, light
+     glass over light sections, so the logo and links never sit on a clash */
+  var topbar = document.querySelector(".top");
+  if (topbar && document.elementsFromPoint) {
+    var DARK = ".plate, .pp-hero, .card__art, .screen, .visual, .close__plate, .setgal figure, .mgal figure, .duo-photos figure, .lost, .foot";
+    var light = function () { return window.matchMedia && matchMedia("(prefers-color-scheme: light)").matches; };
+    var tick = 0;
+    var sense = function () {
+      tick = 0;
+      var y = topbar.offsetHeight + 2, dark = false;
+      var els = document.elementsFromPoint(window.innerWidth / 2, y);
+      for (var i = 0; i < els.length; i++) {
+        var e = els[i]; if (topbar.contains(e) || e === document.body || e === root) continue;
+        var asc = e.closest(".ascent");
+        if (asc) { var p = parseFloat(getComputedStyle(asc).getPropertyValue("--p")) || 0; dark = !asc.classList.contains("is-pinned") || p < 0.42; break; }
+        dark = !!e.closest(DARK); break;
+      }
+      topbar.classList.toggle("on-dark", dark || !light());
+    };
+    var ask = function () { if (!tick) tick = requestAnimationFrame(sense); };
+    window.addEventListener("scroll", ask, { passive: true }); window.addEventListener("resize", ask);
+    try { matchMedia("(prefers-color-scheme: light)").addEventListener("change", ask); } catch (_) {}
+    sense();
+  }
   if (reduced) return;
   /* grids arrive child by child */
   [].forEach.call(document.querySelectorAll("[data-rise]"), function (el) {

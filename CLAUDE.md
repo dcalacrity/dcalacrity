@@ -100,9 +100,16 @@ co-author or contributor anywhere in this repository's history or on GitHub.
   Components use only semantic tokens (`--ground`, `--surface`, `--ink`,
   `--ink-2`, `--line`, `--spark-text`, `--rgb-*` channels). Never hard-code a
   colour in a component.
-- `.paper` emphasis bands are always the opposite of the page. Photos, plates,
-  heroes and screens stay dark in both themes: add new ones to the dark-scope
-  selector list at the top of `site.css`.
+- Everything follows the theme, headers included. `.paper` bands lift off the
+  page with `--band` (a cyan-to-violet glow), they never invert. Photos, plates,
+  screens and the footer stay dark in both themes: add new ones to the
+  dark-scope selector list in the theme block of `site.css`.
+- The nav reads what is under it (`.top.on-dark`): dark glass over photos and
+  plates, light glass over light sections. Never invert the arrow mark.
+- Violet (`--volt`, Pure Alacrity's energy colour) partners the cyan in
+  gradients, glows and labels. Cyan stays the signal.
+- Show, don't tell: the three layers are drawn as the pipeline (`.pipe`), not
+  described in a sentence.
 - Motion uses `--ease`/`--spring` only and must respect
   `prefers-reduced-motion`. Pages cross-fade with view transitions.
 
