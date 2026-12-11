@@ -68,7 +68,7 @@
   --accent: #00c2ff; --focus: #00c2ff; --btn-bg: #f7fafb; --btn-fg: #03080c; --spark-text: #00c2ff;
   --volt: #a78bfa; --volt-text: #b9a3ff; --volt-soft: rgba(167, 139, 250, .16);
   --rgb-ground: 3 8 12; --rgb-surface: 10 21 28; --rgb-surface-2: 14 28 36; --rgb-hair: 165 183 191; --rgb-ink: 238 244 246;
-  --h2-a: #ffffff; --h2-b: #b7b0ff; --fill-dim: #3e525a;
+  --h2-a: #ffffff; --h2-b: #a9c7d4; --fill-dim: #3e525a;
   --band: radial-gradient(70% 140% at 88% 0%, rgba(167, 139, 250, .16), transparent 62%), radial-gradient(60% 120% at 0% 100%, rgba(0, 194, 255, .09), transparent 60%), #07101a;
   --elev: 0 0 0 0 transparent; --elev-hover: 0 30px 80px -40px rgba(124, 92, 255, .45);
   color-scheme: dark;
@@ -81,7 +81,7 @@
   --accent: #050b12; --focus: #5b3fd6; --btn-bg: #050b12; --btn-fg: #f7fafb; --spark-text: #0073a3;
   --volt: #6d4fe0; --volt-text: #5b3fd6; --volt-soft: rgba(109, 79, 224, .1);
   --rgb-ground: 244 247 249; --rgb-surface: 255 255 255; --rgb-surface-2: 238 243 247; --rgb-hair: 30 55 66; --rgb-ink: 5 11 18;
-  --h2-a: #050b12; --h2-b: #3a2a8c; --fill-dim: #aab6bd;
+  --h2-a: #050b12; --h2-b: #2f5664; --fill-dim: #aab6bd;
   --band: radial-gradient(70% 140% at 88% 0%, rgba(124, 92, 255, .12), transparent 62%), radial-gradient(60% 120% at 0% 100%, rgba(0, 170, 230, .09), transparent 60%), #eaf0f6;
   --elev: 0 1px 2px rgba(5, 11, 18, .04), 0 10px 30px -14px rgba(5, 11, 18, .14); --elev-hover: 0 2px 4px rgba(5, 11, 18, .05), 0 26px 50px -22px rgba(80, 50, 200, .28);
   color-scheme: light;
@@ -95,7 +95,7 @@
   --accent: #00c2ff; --focus: #00c2ff; --btn-bg: #f7fafb; --btn-fg: #03080c; --spark-text: #00c2ff;
   --volt: #a78bfa; --volt-text: #b9a3ff; --volt-soft: rgba(167, 139, 250, .16);
   --rgb-ground: 3 8 12; --rgb-surface: 10 21 28; --rgb-surface-2: 14 28 36; --rgb-hair: 165 183 191; --rgb-ink: 238 244 246;
-  --h2-a: #ffffff; --h2-b: #b7b0ff; --fill-dim: #3e525a;
+  --h2-a: #ffffff; --h2-b: #a9c7d4; --fill-dim: #3e525a;
   --band: radial-gradient(70% 140% at 88% 0%, rgba(167, 139, 250, .16), transparent 62%), radial-gradient(60% 120% at 0% 100%, rgba(0, 194, 255, .09), transparent 60%), #07101a;
   --elev: 0 0 0 0 transparent; --elev-hover: 0 30px 80px -40px rgba(124, 92, 255, .45);
   color-scheme: dark;
@@ -1281,18 +1281,18 @@ html.theme-shift *, html.theme-shift *::before, html.theme-shift *::after { tran
 .duo-photos img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
 @media (max-width: 700px) { .duo-photos { grid-template-columns: minmax(0, 1fr); } }
 
-/* ═══ energy: Pure Alacrity's violet joins the cyan ═════════════════════════ */
+/* ═══ energy: Pure Alacrity's violet, used as light, never as text ══════════
+   Violet lives in atmosphere (band glows, hover light, the progress line) and in
+   one place with meaning: the pipeline's money loop. Type and status stay cyan
+   and ink, so nothing gets harder to read. */
 .eyebrow::before, .pill--on::before { background: linear-gradient(135deg, var(--c-spark), var(--volt)); box-shadow: 0 0 0 3px var(--volt-soft), 0 0 12px rgba(124, 92, 255, .35); }
-.nav__ink { background: linear-gradient(90deg, rgba(0, 194, 255, .16), rgba(167, 139, 250, .22)); box-shadow: inset 0 0 0 1px rgba(167, 139, 250, .18); }
-.btn:not(.btn--quiet):hover { box-shadow: 0 10px 30px -12px rgba(0, 194, 255, .45), 0 14px 40px -14px rgba(124, 92, 255, .5); }
+.nav__ink { background: linear-gradient(90deg, rgb(var(--rgb-hair) / .14), rgba(167, 139, 250, .14)); }
+.btn:not(.btn--quiet):hover { box-shadow: 0 10px 28px -14px rgba(0, 194, 255, .4), 0 16px 44px -20px rgba(124, 92, 255, .35); }
 :focus-visible { outline-color: var(--focus); box-shadow: 0 0 0 6px var(--volt-soft); }
 .link { background-image: linear-gradient(90deg, var(--c-spark), var(--volt)); }
-.layer--earn { background: linear-gradient(180deg, rgba(0, 194, 255, .1), rgba(124, 92, 255, .06) 60%, transparent), var(--surface); border-color: rgba(124, 92, 255, .4); }
-.layer:hover { border-color: rgba(124, 92, 255, .45); }
-.momentum__grid dt sup { color: var(--volt-text); }
-.statement b .w.on, .statement:not(.is-filling) b { background: linear-gradient(90deg, var(--ink-hi), var(--volt-text) 140%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
-.st--on { border-color: rgba(124, 92, 255, .45); background: linear-gradient(90deg, rgba(0, 194, 255, .08), rgba(124, 92, 255, .1)); }
-body::before { background: linear-gradient(90deg, var(--c-spark), var(--volt), #ff5fd2); }
+.layer--earn { background: linear-gradient(180deg, rgba(0, 194, 255, .1), rgba(124, 92, 255, .05) 70%, transparent), var(--surface); border-color: rgba(0, 194, 255, .4); }
+.layer:hover { border-color: rgba(0, 194, 255, .45); }
+body::before { background: linear-gradient(90deg, var(--c-spark), var(--volt)); }
 
 /* ═══ the pipeline: three layers, one loop ═════════════════════════════════
    Prove → Scale → Earn, with the money flowing back. Pulses travel the links
@@ -1300,7 +1300,7 @@ body::before { background: linear-gradient(90deg, var(--c-spark), var(--volt), #
 .pipe { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(4.5rem, .62fr) minmax(0, 1fr) minmax(4.5rem, .62fr) minmax(0, 1fr); align-items: center; margin: 0 0 clamp(2.5rem, 5vw, 3.5rem); padding-bottom: 4.25rem; }
 .pipe__node { position: relative; z-index: 1; display: grid; gap: .3rem; padding: 1.25rem 1.2rem 1.15rem; border-radius: 16px; border: 1px solid var(--line-2); background: linear-gradient(180deg, rgb(var(--rgb-surface) / .9), rgb(var(--rgb-surface-2) / .9)); box-shadow: var(--elev); text-align: left; }
 .pipe__node::before { content: ""; position: absolute; inset: -1px; border-radius: inherit; padding: 1px; background: linear-gradient(135deg, var(--c-spark), var(--volt)); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; opacity: .55; pointer-events: none; }
-.pipe__k { font-family: var(--mono); font-size: .66rem; letter-spacing: .14em; text-transform: uppercase; color: var(--volt-text); }
+.pipe__k { font-family: var(--mono); font-size: .66rem; letter-spacing: .14em; text-transform: uppercase; color: var(--spark-text); }
 .pipe__node b { font-family: var(--display); font-size: clamp(1.05rem, 1.5vw, 1.3rem); font-weight: 560; letter-spacing: -.02em; color: var(--ink); line-height: 1.15; }
 .pipe__node small { font-size: .85rem; color: var(--ink-2); line-height: 1.4; }
 .pipe__node--earn { background: linear-gradient(180deg, rgba(0, 194, 255, .12), rgba(124, 92, 255, .1)), rgb(var(--rgb-surface) / .9); }
@@ -1341,3 +1341,9 @@ body::before { background: linear-gradient(90deg, var(--c-spark), var(--volt), #
   .ascent__stage::after { opacity: clamp(0, calc(var(--p, 0) * 3.2 - .3), 1); }
   body:not(.menu-open) .top.is-scrolled:not(.on-dark) .brand__mark { filter: brightness(.72) saturate(1.9) drop-shadow(0 0 1px rgba(0, 50, 80, .55)); }
 }
+
+/* technology: the scene-map product shot */
+.scene-shot { margin: 0; }
+.scene-shot .visual { border-radius: 18px; box-shadow: 0 40px 90px -50px rgba(0, 0, 0, .7); }
+.scene-shot img { display: block; width: 100%; height: auto; }
+.scene-shot figcaption { margin-top: .85rem; }
