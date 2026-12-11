@@ -105,3 +105,16 @@ co-author or contributor anywhere in this repository's history or on GitHub.
   selector list at the top of `site.css`.
 - Motion uses `--ease`/`--spring` only and must respect
   `prefers-reduced-motion`. Pages cross-fade with view transitions.
+
+## Offerings: enterprise first, one list
+
+- For Business leads with four solutions by industry: Real estate & property
+  and Brands, venues & events (available now); Museums, heritage & tourism and
+  Training & industry (pilots forming). "Something else" catches the rest.
+- There is one interest list (/interest), not per-product waitlists. Link to
+  it with `?project=<old id>` to pre-tick a box; never add a new waitlist tile.
+- Originals are framed as the test lab and groundwork for client work.
+  Welcome to Wilmy is the Cape Fear coast and its people, including Wrightsville
+  Beach Ocean Rescue.
+- Numbers match everywhere: Pure Alacrity has 72 modules across seven stages
+  plus Studio. Prize Pool VR was shot Dec 5–6, 2026 and is in post-production.

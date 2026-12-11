@@ -33,10 +33,10 @@
   var CATALOG = [
     /* Business experiences: turnkey production + annual Player & Insights plan */
     {
-      id: "spaces", group: "experiences", name: "Alacrity Spaces · Full-Stack", kicker: "Real estate & developers · available now",
+      id: "spaces", group: "experiences", name: "Real estate & property", kicker: "Alacrity Spaces · available now",
       line: "Walk the home. Redesign it. Flip back to the real one.",
       blurb: "One capture day for a listing, a model home or a development: a 2D film, drone footage and a branching VR tour where buyers choose the room. Our crew shoots it and plans it in Pure.",
-      gets: ["A 2D listing film and drone footage",  "A branching live-action VR tour: buyers choose the room", "Plays on Meta Quest now; web and phone playback in development", "LiDAR scans and measured floor plans (process still being refined), AI restaging, photoreal splat twins and buyer lead scores: in development"],
+      gets: ["A 2D listing film and drone footage",  "A branching live-action VR tour: buyers choose the room", "Plays on Meta Quest now; web and phone playback in development", "LiDAR scans and measured floor plans (process still being refined), virtual restaging, photoreal splat twins and buyer lead scores: in development"],
       next: NEXT_BUSINESS, cta: "Request my Full-Stack shoot", topic: "For Business: Alacrity Spaces (Full-Stack)",
       fields: [
         { id: "propertyType", label: "What kind of property?", type: "chips", required: true, options: ["Residential listing", "Luxury home", "Commercial / office", "Event venue", "Hotel or short-term rental", "Campus / admissions", "Something else"] },
@@ -49,13 +49,13 @@
       budget: ["Under $2,500", "$2,500–$5,000", "$5,000–$15,000", "$15,000+", "Not sure yet"]
     },
     {
-      id: "training", group: "pilots", soon: "soon", statusLabel: "In development · pilots", name: "Alacrity Training", waitTitle: "Tell us about the pilot you have in mind.", cta: "Join the pilot list", kicker: "Industrial, maritime & onboarding",
+      id: "training", group: "pilots", soon: "soon", statusLabel: "In development · pilots", name: "Training & industry", waitTitle: "Tell us about the pilot you have in mind.", cta: "Join the pilot list", kicker: "Safety, onboarding & supplier tours",
       line: "Practice the risky decision safely.",
       blurb: "Branching, filmed scenarios where trainees make the call at each decision point and see what happens. You get a record of every choice, not just a completion tick.",
       gets: ["A filmed scenario with real decision points and outcomes", "Quest builds now; browser and phone in development", "A decision record for each trainee", "Completion records you can use for compliance", "Content updates every year under the site license"],
       next: NEXT_BUSINESS, cta: "Scope my training scenario", topic: "For Business: Alacrity Training",
       fields: [
-        { id: "industry", label: "Your industry", type: "chips", required: true, options: ["Manufacturing / industrial", "Maritime / port", "Construction", "Healthcare", "Hospitality / retail", "Corporate onboarding", "Other"] },
+        { id: "industry", label: "Your industry", type: "chips", required: true, options: ["Manufacturing / industrial", "Maritime / port", "Construction", "Healthcare", "Hospitality / retail", "Corporate onboarding", "Supplier / plant tours for buyers", "Other"] },
         { id: "scenario", label: "What should trainees practice?", type: "textarea", required: true, placeholder: "e.g. a lockout/tagout procedure, a forklift near-miss, a difficult customer, the first day on a vessel" },
         { id: "decisions", label: "How many decisions in one scenario?", type: "chips", options: ["2–3", "4–6", "7 or more", "Help me decide"] },
         { id: "trainees", label: "Trainees per year", type: "chips", options: ["Under 50", "50–250", "250–1,000", "1,000+"] },
@@ -65,47 +65,27 @@
       budget: ["Under $10,000", "$10,000–$25,000", "$25,000–$50,000", "$50,000+", "Not sure yet"]
     },
     {
-      id: "destinations", group: "pilots", soon: "soon", statusLabel: "In development · pilots", name: "Vendors, venues & destinations", waitTitle: "Tell us about the pilot you have in mind.", cta: "Join the pilot list", kicker: "Factories, hospitality, tourism",
-      line: "Inspect the plant, walk the ballroom, visit before you go.",
-      blurb: "A buyer abroad inspects a supplier’s plant with the real line running. A planner walks the ballroom before booking. A visitor steps into a place before the trip. Measured, filmed and provably real.",
-      gets: ["Filmed, explorable places and exhibits", "Guided stories with choices, or free exploration", "Kiosk, trade-show, website and phone versions", "Visitor data: where people went and what they replayed", "Seasonal updates under the annual plan"],
-      next: NEXT_BUSINESS, cta: "Plan my destination experience", topic: "For Business: Alacrity Destinations",
-      fields: [
-        { id: "orgType", label: "You are a…", type: "chips", required: true, options: ["Manufacturer / supplier", "Hotel or venue", "Tourism board / CVB", "Museum or attraction", "University / admissions", "Other"] },
-        { id: "experience", label: "What kind of experience?", type: "chips", required: true, options: ["Walk through a place", "A guided story with choices", "An exhibit companion", "An event or activation", "Not sure yet"] },
-        { id: "stops", label: "How many locations or stops?", type: "chips", options: ["1", "2–5", "6–12", "More than 12"] },
-        { id: "where", label: "Where will people experience it?", type: "multi", options: ["Headsets on site", "Our website", "Trade shows", "Phones / social"] },
-        { id: "place", label: "Where is the place?", type: "text", placeholder: "City or venue" }
-      ],
-      budget: ["Under $10,000", "$10,000–$25,000", "$25,000–$60,000", "$60,000+", "Not sure yet"]
+      id: "destinations", group: "pilots", soon: "soon", statusLabel: "Pilots forming", name: "Museums, heritage & tourism", waitTitle: "Tell us about the place or the collection.", cta: "Join the pilot list", kicker: "Museums, historic sites, attractions, visitor bureaus",
+      line: "Step inside the exhibit. Stand where it happened.",
+      blurb: "Real places and moments, filmed and measured, that visitors can step inside: a historic site, an exhibit, a coastline, an oral history told where it happened. Visitors choose the path, and every reconstruction is labeled.",
+      gets: ["Exhibits and sites visitors can step inside, on headsets in the gallery", "Oral histories filmed in 360 where they happened", "Multi-path stories: visitors choose whose perspective to follow", "Original vs reconstructed, always labeled (the reality switch, in development)", "Remote and accessible visits, school programs and visitor data for reports (in development)"],
+      next: NEXT_BUSINESS, topic: "For Business: Museums, heritage & tourism",
+      waitFields: [
+        { id: "orgType", label: "You are a…", type: "chips", required: true, options: ["Museum", "Historic site", "Aquarium / science center", "Park or attraction", "Tourism board / visitor bureau", "Hotel or venue", "University / archive", "Other"] },
+        { id: "experience", label: "What would you like visitors to do?", type: "multi", required: true, options: ["Step inside a place or a moment", "Hear a story where it happened", "Choose a path through a story", "Visit remotely or from a classroom", "See original vs reconstructed", "Walk a venue before booking", "Not sure yet"] },
+        { id: "where", label: "Where will people experience it?", type: "multi", options: ["Headsets on site", "Our website", "Classrooms", "Phones / social", "A traveling exhibit"] },
+        { id: "place", label: "The place or collection", type: "text", placeholder: "Name and city" }
+      ]
     },
-    {
-      id: "celebrations", group: "experiences", name: "Live events & celebrations", kicker: "VR180 · on request",
-      line: "Concerts, games, festivals and the big day, from inside.",
-      blurb: "Your wedding or milestone, captured so you can step back into the room years from now. You choose which moment to go to: the vows, the first dance, the speeches.",
-      gets: ["VR180/360 capture of the moments you pick", "A menu so you choose which moment to relive", "A private link for phones and browsers (in development)", "Optional headset keepsake for the family", "Spatial audio, so you hear the room as it was"],
-      next: ["We reply within two business days.", "A short call about the day and the venue.", "A written estimate. Your date is held once you approve it.", "A walkthrough of the venue and the shot plan.", "Your experience is delivered as a private link."],
-      cta: "Hold my date", topic: "For Business: Alacrity Celebrations",
-      fields: [
-        { id: "eventType", label: "What’s the event?", type: "chips", required: true, options: ["Concert", "Festival", "Game / sports", "Wedding", "Graduation", "Other celebration"] },
-        { id: "date", label: "Event date", type: "date", required: true },
-        { id: "venue", label: "Venue and city", type: "text", required: true, placeholder: "e.g. Airlie Gardens, Wilmington" },
-        { id: "guests", label: "Guests", type: "chips", options: ["Under 50", "50–150", "150+"] },
-        { id: "moments", label: "Moments to capture", type: "multi", options: ["Getting ready", "Ceremony / vows", "First dance", "Speeches", "Reception", "The whole day"] },
-        { id: "relive", label: "How will you relive it?", type: "chips", options: ["Phone or browser link", "A headset keepsake", "Both"] }
-      ],
-      budget: ["Under $1,500", "$1,500–$3,000", "$3,000–$6,000", "$6,000+", "Not sure yet"]
-    },
-
     /* Production & creative */
     {
-      id: "production", group: "production", name: "Commercial production", kicker: "Shoots, edits, colour & social",
-      line: "The same crew, pointed at your brief.",
-      blurb: "Brand films, social content, event recaps and destination films from the crew that makes our own titles. Flat video is welcome. It can be interactive or 360 when that helps.",
+      id: "production", group: "experiences", name: "Brands, venues & events", kicker: "Commercial production · available now",
+      line: "Brand films, events and places, from the same crew.",
+      blurb: "Brand films, social content, event recaps, venue walk-throughs and VR180 event capture from the crew that makes our own titles. Flat video is welcome; it can be interactive or 360 when that helps.",
       gets: ["Half-day, full-day and multi-day shoots", "Editing, colour (DaVinci Resolve) and captions", "Social cutdowns in every aspect ratio", "Destination and shop features for Cape Fear businesses", "Planned in Pure Alacrity, so the call sheet is always current"],
       next: NEXT_PRODUCTION, cta: "Get my estimate", topic: "For Business: Commercial production",
       fields: [
-        { id: "need", label: "What do you need?", type: "multi", required: true, options: ["Shoot only", "Shoot + edit", "Edit my footage", "Colour grade", "Social content pack", "Brand film", "Event recap", "Destination / place film"] },
+        { id: "need", label: "What do you need?", type: "multi", required: true, options: ["Shoot only", "Shoot + edit", "Edit my footage", "Colour grade", "Social content pack", "Brand film", "Event recap", "Destination / place film", "VR180 / 360 event capture", "Venue walk-through"] },
         { id: "deliverables", label: "What should we hand you?", type: "chips", options: ["One hero video", "Hero + cutdowns", "A social series", "Raw footage", "Not sure yet"] },
         { id: "days", label: "Shoot length", type: "chips", options: ["Half day", "Full day", "Multiple days", "No shoot needed"] },
         { id: "location", label: "Location", type: "text", placeholder: "City or venue" },
@@ -114,7 +94,7 @@
       budget: ["Under $500", "$500–$2,000", "$2,000–$10,000", "$10,000+", "Not sure yet"]
     },
     {
-      id: "coverage", group: "production", name: "Script coverage", kicker: "Limited slots each month",
+      id: "coverage", group: "filmmakers", name: "Script coverage", kicker: "Limited slots each month",
       line: "Notes from someone who has worked every department.",
       blurb: "Coverage from D.C Agwu, who has produced, directed, written and worked every department on a set. Notes on the story, and on whether it can actually be made.",
       gets: ["A written coverage report", "Story, structure, character and dialogue notes", "A producibility read: locations, cast size, schedule risk", "Branch-design notes for interactive scripts", "Turnaround agreed before you send pages"],
@@ -131,7 +111,7 @@
 
     /* Join the network */
     {
-      id: "creators", group: "network", name: "Creator seed program", kicker: "25 creators · now enrolling",
+      id: "creators", group: "filmmakers", name: "Creator seed program", kicker: "25 creators · now enrolling",
       line: "Long-form needs real production tools.",
       blurb: "For mid-size YouTube channels moving to long-form. Plan your shoots in Pure Alacrity, and make choose-your-path episodes your audience can play on Alacrity Player.",
       gets: ["Pure Alacrity, free like it is for everyone", "A free year of storage and live support once they launch", "Help building your first interactive episode", "Viewer choice data, including sponsor moments", "In exchange: an honest behind-the-scenes mention"],
@@ -145,7 +125,7 @@
       ]
     },
     {
-      id: "crew", group: "network", name: "Crew network", kicker: "Freelancers · join the bench",
+      id: "crew", group: "filmmakers", name: "Crew network", kicker: "Freelancers · join the bench",
       line: "Get booked on real productions.",
       blurb: "Our in-house crew hires freelancers for every job, through Pure Alacrity. Join the bench now. Your credits become a verified profile when the Marketplace opens.",
       gets: ["Paid days on Spaces, Training and commercial shoots", "Call sheets and approvals in Pure Alacrity", "Credits that build a verified profile", "First access to the Pure Marketplace"],
@@ -159,87 +139,51 @@
       ]
     },
 
-    /* Coming soon: greyed out, waitlist only */
-    { id: "channels", group: "soon", soon: "soon", statusLabel: "Early access in Pure", name: "Pure channels", kicker: "Pure Alacrity · free", line: "Your production’s chat, wired to the schedule.", blurb: "Every production gets #general, #client and a channel per department, with crew added from the call sheet. Move a scene and Pure tells the people it affects. Free, like the rest of Pure’s core.", topic: "Waitlist: Pure channels beta", waitQ: { id: "size", label: "Your typical crew size", options: ["Under 10", "10–30", "30–100", "100+"] } },
-    { id: "certified", group: "soon", soon: "soon", statusLabel: "In development", name: "Alacrity Certified crews", kicker: "Camera operators & Part 107 pilots", line: "Learn the capture spec. Get booked in your city.", blurb: "Local operators learn our capture spec, pass a paid test shoot and get booked for Experience Machine jobs through Pure, with Wilmington producers approving each position live. Raleigh and Charlotte first.", topic: "Waitlist: Alacrity Certified crews", waitQ: { id: "city", label: "Your city", options: ["Wilmington", "Raleigh / Triangle", "Charlotte", "Atlanta", "Los Angeles", "New York", "Somewhere else"] } },
-    { id: "artdept", group: "soon", soon: "soon", statusLabel: "In development · prototype", name: "Pure Art Department", kicker: "For studio art departments", line: "Dress the scanned set before anyone builds.", blurb: "Scan a location, dress it at true scale with real catalog pieces and AI concepts, walk it in a headset, and send every approved item straight into the budget and breakdown.", topic: "Waitlist: Pure Art Department", waitQ: { id: "role", label: "Your role", options: ["Production designer", "Art director", "Set decorator", "Location manager", "Producer", "Other"] } },
-    { id: "commerce", group: "soon", soon: "soon", statusLabel: "Later", name: "Art, decor & commerce", kicker: "Galleries, furniture, brands", line: "See the real thing, at true scale, in your own room.", blurb: "A collector sees the real painting on their own wall; a shopper places real products in their measured room. Needs phone self-capture, so it will open through one gallery or brand partner.", topic: "Waitlist: Art, decor & commerce", waitQ: { id: "kind", label: "You are a…", options: ["Gallery or artist", "Furniture / decor brand", "Retailer", "Other"] } },
-    { id: "storage", group: "soon", soon: "soon", statusLabel: "Coming soon", name: "Pure Storage", kicker: "Pure Alacrity", line: "Footage, dailies and review copies inside the production.", blurb: "Cloud storage linked to the scenes and takes it belongs to, from 1 TB to 20 TB, with archive tiers for wrapped productions. The software itself stays free.", topic: "Waitlist: Pure Storage", waitQ: { id: "size", label: "How much footage per production?", options: ["Under 1 TB", "1–5 TB", "5–20 TB", "20 TB+"] } },
-    { id: "swas", group: "soon", soon: "soon", name: "Services through Pure", kicker: "Pure Alacrity", line: "Our team does the work inside your production.", blurb: "Producer and production management, schedule and budget builds, post and deliverables supervision, and interactive story and VR consulting, delivered inside Pure.", topic: "Waitlist: Services through Pure", waitQ: { id: "service", label: "Which service?", options: ["Production management", "Schedule & budget", "Post supervision", "Interactive / VR consulting"] } },
-    { id: "support", group: "soon", soon: "soon", name: "Live support", kicker: "Pure Alacrity", line: "Real people on call, including shoot days.", blurb: "Real-time help from people who run sets, with a guaranteed response on shoot days.", topic: "Waitlist: Live support", waitQ: { id: "shootDays", label: "Shoot days a year", options: ["Under 10", "10–30", "30–100", "100+"] } },
-    { id: "player", group: "soon", soon: "soon", name: "Player hosting & Insights", kicker: "For any Pure user", line: "Publish your own experience. See what people chose.", blurb: "Stream your interactive experience to headsets, the web and phones, with viewer journeys, completion and choice data. Today it comes with every in-house production.", topic: "Waitlist: Player hosting & Insights", waitQ: { id: "what", label: "What would you publish?", options: ["A film or series", "A business experience", "A training scenario", "Something else"] } },
-    { id: "marketplace", group: "soon", soon: "soon", name: "Pure Marketplace", kicker: "Crew, gear, locations, services", line: "Book it where you plan it.", blurb: "Hire crew from verified credits, rent gear, book locations and services, and buy templates without leaving the schedule.", topic: "Waitlist: Pure Marketplace", waitQ: { id: "side", label: "You would mostly…", options: ["Hire crew and book gear", "Offer my services", "Sell templates or assets", "List a location"] } },
-    { id: "studio", group: "soon", soon: "soon", name: "Studio & Enterprise", kicker: "Pure Alacrity", line: "Every production, one dashboard.", blurb: "Multi-production dashboards, production benchmarks, SSO, SLA support and security reviews, with storage bundled.", topic: "Waitlist: Studio & Enterprise", waitQ: { id: "productions", label: "Productions a year", options: ["1–5", "6–20", "20+"] } },
-    { id: "education", group: "soon", soon: "soon", name: "Education license", kicker: "Film programs", line: "Students use Pure free. Programs get the rest.", blurb: "Bundled storage, live support and instructor dashboards for film programs. Students use Pure Alacrity free regardless.", topic: "Waitlist: Education license", waitQ: { id: "students", label: "Students in the program", options: ["Under 50", "50–200", "200+"] } },
-    { id: "publishing", group: "soon", soon: "soon", name: "Alacrity Publishing", kicker: "For creators on Player", line: "Release your story under our label.", blurb: "Build on Pure and Player, and we handle store submission, porting and marketing for a revenue share.", topic: "Waitlist: Alacrity Publishing", waitQ: { id: "stage", label: "Where is your project?", options: ["An idea", "Script written", "Shot", "Ready to release"] } },
-    { id: "pass", group: "soon", soon: "soon", name: "Alacrity Pass", kicker: "Quest & phones", line: "Every live-action interactive story, one app.", blurb: "One subscription for our originals and third-party stories built on Player, on Meta Quest and phones.", topic: "Waitlist: Alacrity Pass", waitQ: { id: "device", label: "Where would you watch?", options: ["Meta Quest", "Phone", "Both"] } }
+    /* Anything else: one general enquiry */
+    { id: "other", group: "other", name: "Something else", kicker: "Any industry", line: "Tell us the place or the problem.", blurb: "If your use isn’t listed, tell us what people need to step into, practice or see. We’ll tell you plainly what we can do today and what’s still in development.",
+      gets: ["A straight answer on what’s possible today", "A demo on a headset or your phone", "A written estimate if it’s a fit"], next: NEXT_BUSINESS, cta: "Send it", topic: "For Business: Something else", scope: false,
+      fields: [
+        { id: "industry", label: "Your industry", type: "chips", required: true, options: ["Real estate", "Museum / heritage", "Tourism / hospitality", "Manufacturing / industrial", "Healthcare", "Education", "Retail / brand", "Film / media", "Government / public safety", "Other"] },
+        { id: "goal", label: "What do you want people to do?", type: "multi", required: true, options: ["Walk a real place remotely", "Step inside a story or a moment", "Practice a decision safely", "See what is real vs changed", "Watch a film or event from inside", "Not sure yet"] },
+        { id: "detail", label: "Tell us more", type: "textarea", placeholder: "The place, the audience, a deadline, what success looks like." }
+      ] }
   ];
 
   var GROUPS = [
     { id: "experiences", title: "Available now", note: "Booking in Wilmington and across North Carolina." },
-    { id: "pilots", title: "In development · pilots", note: "Not open yet. Tell us about your project and we’ll talk when pilots open." },
-    { id: "production", title: "Production & creative", note: "Available now." },
-    { id: "network", title: "Join the network", note: "Open now." },
-    { id: "soon", title: "Coming soon", note: "Not open yet. Join the waitlist and we’ll email you once, when it opens." }
+    { id: "pilots", title: "Pilots forming", note: "Tell us about your project. We’re choosing first partners now." },
+    { id: "other", title: "Not listed?", note: "Any industry. We’ll answer plainly." },
+    { id: "filmmakers", title: "For filmmakers & crew", note: "Open now." }
   ];
 
   /* ── the interest list (/interest): upcoming projects, same engine ───── */
   var ROLE = function (opts) { return { id: "role", label: "Which best describes you?", type: "chips", required: true, options: opts }; };
   var NOTE = { id: "note", label: "Anything you’d like us to know? (optional)", type: "textarea", placeholder: "What drew you to it, how you’d like to be involved, links." };
   var FANS = ["Fan / viewer", "Investor", "Partner or sponsor", "Press", "Cast or crew", "Studio or distributor"];
+  /* One list, not a dozen waitlists. People say who they are and what they would
+     use it for, in plain words; we email when something opens for that use. Old
+     ?project= links still work: they pre-tick the matching box. */
+  var FOLLOW = ["When it opens for my use case", "Pure Alacrity news (storage, channels, marketplace, studio plans)", "Prize Pool VR", "Sidequest", "Welcome to Wilmy", "Monthly investor update"];
   var INTEREST = [
-    { id: "prizepool", group: "originals", soon: "in production", statusLabel: "In production · shooting in Wilmington", name: "Prize Pool VR", kicker: "The first Open World Movie", line: "Walk anywhere in the story. Choose by what you do. The story still lands.",
-      blurb: "The first Open World Movie: walk anywhere in the story, choose by what you do, and the story still lands. A campus water-gun game with a million-dollar prize. Play as Hope, finding her way out of a toxic crew, or Chase, who’ll do anything to win.", topic: "Interest list: Prize Pool VR", after: ["Explore Prize Pool VR", "/work/prize-pool"],
-      waitFields: [ROLE(FANS), { id: "want", label: "What do you want to hear about?", type: "multi", options: ["Trailer and first look", "Screenings", "Behind the scenes", "Casting calls", "Crew calls", "Investment", "Sponsorship"] }, NOTE] },
-    { id: "ppscreenings", group: "originals", soon: "screenings", statusLabel: "Screenings · TBA", name: "Prize Pool VR screenings", kicker: "Premiere and screening updates", line: "Be first to know where to see it.",
-      blurb: "Get an email when Prize Pool VR, the first Open World Movie, announces its premiere and screenings. Walk anywhere in the story. Choose by what you do. The story still lands.", topic: "Interest list: Prize Pool VR screenings", after: ["Explore Prize Pool VR", "/work/prize-pool"],
-      waitFields: [ROLE(["Viewer", "Press", "Screening venue", "Educator", "Industry"]), { id: "city", label: "Your city (optional)", type: "text", placeholder: "Where would you like to see it?" }, NOTE] },
-    { id: "sidequest", group: "originals", soon: "in post", statusLabel: "Season 1 Part 1 · in post", name: "Sidequest", kicker: "Crime dramedy series", line: "Somewhere, a website is hiring.",
-      blurb: "The series that started it all. Season 1 Part 1 is in post-production, with a world written to grow into choose-your-path episodes, VR missions and more.", topic: "Interest list: Sidequest", after: ["Play the job board", "/work/sidequest#job"],
-      waitFields: [ROLE(FANS), { id: "want", label: "What do you want to hear about?", type: "multi", options: ["Season 1 Part 1 release", "Choose-your-path episodes", "VR squad missions", "Investment", "Distribution"] }, NOTE] },
-    { id: "wilmy", group: "originals", soon: "in production", statusLabel: "In production", name: "Welcome to Wilmy", kicker: "Documentary", line: "Surf and beach culture on the Cape Fear coast.",
-      blurb: "A portrait of the Wilmington coast and the people who make it what it is, shot under a City of Wilmington permit.", topic: "Interest list: Welcome to Wilmy", after: ["About Welcome to Wilmy", "/work/welcome-to-wilmy"],
-      waitFields: [ROLE(["Fan / viewer", "Local business", "Tourism partner", "Sponsor", "Press", "Want to be featured"]), NOTE] },
-
-    { id: "pass", group: "branches", soon: "soon", statusLabel: "In development", name: "Alacrity Pass", kicker: "Meta Quest & phones", line: "Every live-action interactive story, one app.",
-      blurb: "One subscription for our originals and partner titles built on Alacrity Player, starting with Right Here Right Now! On Quest and phones.", topic: "Interest list: Alacrity Pass",
-      waitFields: [ROLE(["Viewer", "Filmmaker with a title", "Studio or distributor", "Investor", "Press"]), { id: "device", label: "Where would you watch?", type: "chips", options: ["Meta Quest", "Phone", "Both", "Another headset"] }, NOTE] },
-    { id: "walkable", group: "branches", soon: "pilot", statusLabel: "In development · pilot on Prize Pool VR", name: "Walkable movie sets", kicker: "For studios and fans", line: "Step into the world of the film between scenes.",
-      blurb: "We’re developing a process to capture production sets with LiDAR and Gaussian splats so fans can walk the world of the film. The scanning workflow is still being refined for Prize Pool VR.", topic: "Interest list: Walkable movie sets",
-      waitFields: [ROLE(["Studio or producer", "Marketing / distribution", "Fan", "Investor", "Press"]), NOTE] },
-    { id: "venues", group: "branches", soon: "soon", statusLabel: "In development · testing", name: "VR venue stories", kicker: "Arcades & location-based VR", line: "A group votes. The story changes.",
-      blurb: "15–20 minute live-action branching stories where a whole group votes on the choices, licensed to VR arcades and venues. Testing with VR venue operators.", topic: "Interest list: VR venue licensing",
-      waitFields: [ROLE(["VR venue or arcade operator", "Investor", "Filmmaker", "Press", "Player"]), NOTE] },
-    { id: "creatoreps", group: "branches", soon: "soon", statusLabel: "In development", name: "Creator episodes", kicker: "YouTube creators", line: "Choose-your-path episodes your audience plays.",
-      blurb: "Interactive episodes hosted on Alacrity Player for creators moving to long-form, with data on which choices viewers made, including sponsor moments.", topic: "Interest list: Creator episodes", after: ["Apply to the creator seed program", "/start?service=creators"],
-      waitFields: [ROLE(["Creator", "Brand or sponsor", "Viewer", "Investor"]), { id: "channel", label: "Your channel (optional)", type: "url", placeholder: "https://youtube.com/@…" }, NOTE] },
-
-    { id: "machine", group: "platform", soon: "in development", statusLabel: "In development · first build underway", name: "The Experience Machine app", kicker: "Meta Quest & phones", line: "Step inside. Change it. Know what’s real.",
-      blurb: "The flagship: featured real places, create-with-AI tools and the reality switch, on the Meta store and phones. The first end-to-end build is underway now.", topic: "Interest list: The Experience Machine app", after: ["How it works", "/technology#machine"],
-      waitFields: [ROLE(["Curious viewer", "Real estate / developer", "Employer or trainer", "Vendor or manufacturer", "Investor", "Press"]), NOTE] },
-    { id: "channels", group: "platform", soon: "soon", statusLabel: "Early access in Pure", name: "Pure channels beta", kicker: "Free in Pure Alacrity", line: "Your production’s chat, wired to the schedule.",
-      blurb: "Every production gets #general, #client and a channel per department. Move a scene and Pure tells the people it affects. Free, like the rest of Pure’s core.", topic: "Interest list: Pure channels beta", after: ["Open Pure Alacrity", "https://dcalacrity.com/pure"],
-      waitFields: [ROLE(["Producer", "Director", "Department head", "Crew", "Student", "Film program"]), { id: "size", label: "Typical crew size", type: "chips", options: ["Under 10", "10–30", "30–100", "100+"] }, NOTE] },
-    { id: "certified", group: "platform", soon: "soon", statusLabel: "In development", name: "Alacrity Certified crews", kicker: "Camera operators & Part 107 pilots", line: "Learn the capture spec. Get booked in your city.",
-      blurb: "Local operators learn our capture spec, pass a paid test shoot, and get booked for Experience Machine jobs through Pure. Raleigh and Charlotte first, then Atlanta, LA and New York.", topic: "Interest list: Alacrity Certified crews", after: ["Join the bench now", "/start?service=crew"],
-      waitFields: [ROLE(["Camera operator", "Drone / LiDAR pilot", "360 / VR specialist", "Editor", "Production company"]), { id: "city", label: "Your city", type: "chips", options: ["Wilmington", "Raleigh / Triangle", "Charlotte", "Atlanta", "Los Angeles", "New York", "Elsewhere"] }, NOTE] },
-    { id: "artdept", group: "platform", soon: "soon", statusLabel: "In development · prototype", name: "Pure Art Department", kicker: "For studio art departments", line: "Dress the scanned set before anyone builds.",
-      blurb: "Scan a location, dress it at true scale with real catalog pieces and AI concepts, walk it in a headset, and send every approved item straight into the budget.", topic: "Interest list: Pure Art Department",
-      waitFields: [ROLE(["Production designer", "Art director", "Set decorator", "Location manager", "Producer", "Studio"]), NOTE] },
-    { id: "lab", group: "platform", soon: "planned", statusLabel: "Planned with UNCW", name: "Alacrity Lab", kicker: "Research", line: "Where the next medium gets built.",
-      blurb: "Planned research with UNCW faculty on live-action VR synchronized to real props, so you reach for the valve in the footage and your hand finds a real one.", topic: "Interest list: Alacrity Lab",
-      waitFields: [ROLE(["Researcher", "Educator", "Student", "Training partner", "Funder"]), NOTE] },
-
-    { id: "investors", group: "company", soon: "monthly", statusLabel: "Monthly investor update", name: "Investor updates", kicker: "D.C Alacrity · Wilmington, NC", line: "Company news and investor conversations.",
-      blurb: "A company update: released work, production tools, the Experience Machine build and the slate. For angels, funds and accelerators.", topic: "Interest list: Investor updates", cta: "Get the updates",
-      waitFields: [ROLE(["Angel", "Fund", "Accelerator", "Strategic partner", "Advisor"]), { id: "layer", label: "Most interested in", type: "multi", options: ["The Experience Machine", "Pure Alacrity", "Film & media", "All of it"] }, NOTE] }
+    { id: "updates", group: "list", soon: "list", statusLabel: "The D.C Alacrity list", name: "The D.C Alacrity list", kicker: "One list for everything in development", line: "Tell us how you’d use it. We’ll email when it’s ready for you.",
+      blurb: "The Experience Machine, new Pure Alacrity plans and our originals are in development. Tell us who you are and what you’d use them for, and we’ll email you when something opens for that use. No newsletter you didn’t ask for.",
+      topic: "Interest list", cta: "Get on the list", after: ["See what’s live today", "/technology"], doneLine: "We’ll email you when something opens for the uses you picked, and only then.",
+      waitFields: [
+        { id: "role", label: "Which best describes you?", type: "chips", required: true, options: ["Real estate / property", "Museum / heritage / attraction", "Tourism / venue / hospitality", "Employer / training", "Manufacturer / supplier", "Brand / agency", "School / film program", "Filmmaker / crew / creator", "Investor", "Press", "Fan / viewer", "Other"] },
+        { id: "use", label: "What would you use it for?", type: "multi", required: true, options: ["Let buyers or visitors walk a real place before they arrive", "Turn an exhibit, a site or a history into something people step inside", "Train people on real decisions, safely", "Film a brand, an event or a place", "Run my productions in Pure Alacrity", "Watch and play interactive films", "Something else"] },
+        { id: "follow", label: "What should we email you about?", type: "multi", options: FOLLOW },
+        NOTE
+      ] }
   ];
-  var INTEREST_GROUPS = [
-    { id: "originals", title: "Alacrity Originals", note: "Our own titles: the lab and the showroom." },
-    { id: "branches", title: "Entertainment branches", note: "New ways our films reach people." },
-    { id: "platform", title: "The platform", note: "What we’re building next." },
-    { id: "company", title: "The company", note: "For investors and partners." }
-  ];
+  var INTEREST_GROUPS = [{ id: "list", title: "The list", note: "One list for everything in development." }];
+  var PREFILL = {
+    prizepool: { follow: ["Prize Pool VR"] }, ppscreenings: { follow: ["Prize Pool VR"] }, sidequest: { follow: ["Sidequest"] }, wilmy: { follow: ["Welcome to Wilmy"] },
+    investors: { role: "Investor", follow: ["Monthly investor update"] },
+    pass: { use: ["Watch and play interactive films"] }, walkable: { use: ["Watch and play interactive films"] }, venues: { use: ["Watch and play interactive films"] }, creatoreps: { role: "Filmmaker / crew / creator", use: ["Run my productions in Pure Alacrity"] },
+    channels: { use: ["Run my productions in Pure Alacrity"], follow: ["Pure Alacrity news (storage, channels, marketplace, studio plans)"] }, storage: { use: ["Run my productions in Pure Alacrity"], follow: ["Pure Alacrity news (storage, channels, marketplace, studio plans)"] },
+    certified: { role: "Filmmaker / crew / creator" }, artdept: { role: "Filmmaker / crew / creator" }, education: { role: "School / film program" },
+    machine: { follow: ["When it opens for my use case"] }, museums: { role: "Museum / heritage / attraction", use: ["Turn an exhibit, a site or a history into something people step inside"] }
+  };
   var interest = root.getAttribute("data-funnel") === "interest";
   var MODE = interest ? {
     key: "dca-interest-v1", param: "project", path: "/interest", firstStep: "Project", waitStep: "Your interest",
@@ -268,6 +212,7 @@
   var soonLabel = function (svc) { return svc.statusLabel || ("Coming " + svc.soon); };
   var waitSpecs = function (svc) { return svc.waitFields || (svc.waitQ ? [Object.assign({ type: "chips" }, svc.waitQ)] : (svc.fields || [])); };
   var stepsFor = function (svc) {
+    if (interest) return ["waitlist", "you"];
     if (!svc) return ["service"];
     if (svc.soon) return ["service", "waitlist", "you"];
     return svc.scope === false ? ["service", "details", "you"] : ["service", "details", "scope", "you"];
@@ -467,14 +412,14 @@
     else if (s === "scope") view = renderFields("Step 3 · " + svc.name, "Timing and budget.", null, scopeFields(svc), bagFor(svc), "Continue");
     else if (s === "waitlist") view = renderFields(soonLabel(svc) + " · " + svc.name, svc.waitTitle || MODE.waitTitle, svc.blurb, waitSpecs(svc), bagFor(svc), "Continue");
     else if (s === "you") view = renderYou(svc);
-    if (svc && s !== "service") view.insertBefore(el("button", { type: "button", class: "fchange", onclick: function () { go(0); } }, [el("span", { text: svc.name }), el("small", { text: "Change" })]), view.firstChild);
+    if (svc && s !== "service" && !interest) view.insertBefore(el("button", { type: "button", class: "fchange", onclick: function () { go(0); } }, [el("span", { text: svc.name }), el("small", { text: "Change" })]), view.firstChild);
     stage.appendChild(view);
     root.classList.toggle("is-soon", !!(svc && svc.soon && !interest));
     renderRail(); renderSide();
     if (focus) { var h = stage.querySelector(".fstep__h"); if (h) h.focus({ preventScroll: true }); var top = root.getBoundingClientRect().top + window.scrollY - 90; if (window.scrollY > top) window.scrollTo({ top: top, behavior: "smooth" }); }
   };
   var detailsTitle = function (svc) {
-    return { spaces: "Tell us about the property.", training: "Tell us what people need to practice.", destinations: "Tell us about the place.", celebrations: "Tell us about the event.", production: "Tell us about the shoot.", coverage: "Tell us about the script.", creators: "Tell us about your channel.", crew: "Tell us what you do." }[svc.id] || "Tell us about it.";
+    return { spaces: "Tell us about the property.", training: "Tell us what people need to practice.", destinations: "Tell us about the place.", celebrations: "Tell us about the event.", production: "Tell us about the shoot.", other: "Tell us what you have in mind.", coverage: "Tell us about the script.", creators: "Tell us about your channel.", crew: "Tell us what you do." }[svc.id] || "Tell us about it.";
   };
 
   var go = function (i) { state.step = Math.max(0, i); render(true); };
@@ -544,7 +489,7 @@
     if (svc.after) row.appendChild(el("a", { class: "btn", href: svc.after[1], text: svc.after[0] }));
     else if (svc.group === "experiences") row.appendChild(el("a", { class: "btn", href: "/work/right-here-right-now", text: "See an experience we shipped" }));
     else row.appendChild(el("a", { class: "btn", href: "https://dcalacrity.com/pure", text: "Open Pure Alacrity" }));
-    row.appendChild(el("button", { type: "button", class: "link", text: "Start another", onclick: function () { state.service = null; go(0); } }));
+    if (!interest) row.appendChild(el("button", { type: "button", class: "link", text: "Start another", onclick: function () { state.service = null; go(0); } }));
     box.appendChild(row);
     stage.appendChild(box);
     rail.querySelectorAll(".rail__step").forEach(function (li) { li.classList.add("is-done"); li.classList.remove("is-on"); });
@@ -553,6 +498,12 @@
 
   /* ── boot ───────────────────────────────────────────────────────────── */
   var qs = new URLSearchParams(window.location.search), want = qs.get(MODE.param) || qs.get("service") || qs.get("project");
-  if (want && byId[want]) { state.service = want; state.step = 1; }
+  if (interest) {
+    state.service = "updates"; state.step = 0;
+    var pre = PREFILL[want], bag = bagFor(byId.updates);
+    if (pre) Object.keys(pre).forEach(function (k) { if (Array.isArray(pre[k])) { var cur = Array.isArray(bag[k]) ? bag[k] : []; pre[k].forEach(function (v) { if (cur.indexOf(v) < 0) cur.push(v); }); bag[k] = cur; } else if (!bag[k]) bag[k] = pre[k]; });
+  } else if (want && byId[want]) { state.service = want; state.step = 1; }
+  else if ({ celebrations: "production", museums: "destinations", venues: "destinations", commerce: "other" }[want]) { state.service = { celebrations: "production", museums: "destinations", venues: "destinations", commerce: "other" }[want]; state.step = 1; }
+  else if (want) { window.location.replace("/interest?project=" + encodeURIComponent(want)); return; }
   render(false);
 })();
