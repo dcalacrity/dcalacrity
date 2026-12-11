@@ -78,16 +78,13 @@ co-author or contributor anywhere in this repository's history or on GitHub.
   Producer & Experience Architect.
 - AI is a tool, not a marketing piece. Never sell a feature as "with AI"
   ("change it with AI", "AI restyling"). Say what the person does: "change it
-  at will", "restyling", "virtual restaging". The owner's pitch names
-  generative AI as what lays the industry's fragility bare; use it in the
-  pitch's own words and keep the rest of the site ready and excited.
+  at will", "restyling", "virtual restaging". Generative AI is a change the
+  industry must adapt to: name its dangers and its benefits, never sound
+  afraid of it, and stay excited. D.C Alacrity is building to lead the way.
 - The pitch (owner's words, used on Home, Investors, Company and Press):
   "For over a century, cinema has remained frozen inside a flat, unchangeable
   frame, and the industry behind it has stayed trapped in fragmented tools,
-  workflows and ecosystems. Now, in the age of generative AI, that fragility
-  is laid bare: machines can fabricate flat video in seconds, sidelining human
-  craft, splintering crews even further and threatening the existential
-  purpose of the filmmaker. D.C Alacrity is building the Experience Machine to
+  workflows and ecosystems. Now generative AI is changing everything at once: machines can make flat video in seconds. That brings real dangers for craft, crews and trust, and extraordinary new tools for the people who learn to use them. The industry has to adapt, and D.C Alacrity is building to lead the way. D.C Alacrity is building the Experience Machine to
   let you step inside real environments, movies, homes and workplaces, alter
   the reality around you at will, and flip one switch to prove what is
   genuinely real. Every stage of that work, from script and schedule to live
