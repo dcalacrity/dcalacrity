@@ -78,21 +78,25 @@ co-author or contributor anywhere in this repository's history or on GitHub.
   Producer & Experience Architect.
 - AI is a tool, not a marketing piece. Never sell a feature as "with AI"
   ("change it with AI", "AI restyling"). Say what the person does: "change it
-  at will", "restyling", "virtual restaging". AI can be named as a force
-  changing the world, always in D.C Alacrity's voice: ready and excited for
-  the future ("Now AI can imagine anything, and we're ready for it"), never
-  fearful ("AI can fake anything", "trust broke", deepfake scare stats).
-- The vision, used on Home, Investors, Company and Press: "For over a century,
-  video only let us watch. Now AI can imagine anything, and we're ready for
-  it. D.C Alacrity is
-  building the machine that lets you step inside real environments, movies,
-  homes and workplaces, change the reality around you at will, and flip one
-  switch to see what is actually real. The entire process is powered by our
-  own software, Pure Alacrity. Free access to Pure Alacrity unites media crews
-  everywhere into one workforce: pioneering movies you can play and walk
-  inside, capturing real places for businesses every day, and building the
-  single platform designed to run the entire industry's productions, crews
-  and money."
+  at will", "restyling", "virtual restaging". The owner's pitch names
+  generative AI as what lays the industry's fragility bare; use it in the
+  pitch's own words and keep the rest of the site ready and excited.
+- The pitch (owner's words, used on Home, Investors, Company and Press):
+  "For over a century, cinema has remained frozen inside a flat, unchangeable
+  frame, and the industry behind it has stayed trapped in fragmented tools,
+  workflows and ecosystems. Now, in the age of generative AI, that fragility
+  is laid bare: machines can fabricate flat video in seconds, sidelining human
+  craft, splintering crews even further and threatening the existential
+  purpose of the filmmaker. D.C Alacrity is building the Experience Machine to
+  let you step inside real environments, movies, homes and workplaces, alter
+  the reality around you at will, and flip one switch to prove what is
+  genuinely real. Every stage of that work, from script and schedule to live
+  set, post and business, flows through Pure Alacrity, an all-in-one
+  production workspace. By keeping every core tool free, it connects scattered
+  crews into a global network: pioneering playable live-action films you can
+  walk inside, capturing real-world spaces for enterprise every day, and
+  building a unified operating system for the industry’s productions, crews
+  and capital."
 
 ## Theme and motion
 
