@@ -78,13 +78,16 @@ co-author or contributor anywhere in this repository's history or on GitHub.
   Producer & Experience Architect.
 - AI is a tool, not a marketing piece. Never sell a feature as "with AI"
   ("change it with AI", "AI restyling"). Say what the person does: "change it
-  at will", "restyling", "virtual restaging". Mentioning AI as the problem
-  ("now AI can fake anything") is fine.
+  at will", "restyling", "virtual restaging". AI can be named as a force
+  changing the world, always in D.C Alacrity's voice: ready and excited for
+  the future ("Now AI can imagine anything, and we're ready for it"), never
+  fearful ("AI can fake anything", "trust broke", deepfake scare stats).
 - The vision, used on Home, Investors, Company and Press: "For over a century,
-  video only let us watch, and now AI can fake anything. D.C Alacrity is
+  video only let us watch. Now AI can imagine anything, and we're ready for
+  it. D.C Alacrity is
   building the machine that lets you step inside real environments, movies,
   homes and workplaces, change the reality around you at will, and flip one
-  switch to prove what is actually real. The entire process is powered by our
+  switch to see what is actually real. The entire process is powered by our
   own software, Pure Alacrity. Free access to Pure Alacrity unites media crews
   everywhere into one workforce: pioneering movies you can play and walk
   inside, capturing real places for businesses every day, and building the
