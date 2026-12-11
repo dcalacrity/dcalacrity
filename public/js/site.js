@@ -440,3 +440,40 @@
     });
   } catch (_) {}
 })();
+
+/* ── finish: theme changes glide, the nav indicator, staggered arrivals, image fades ── */
+(function () {
+  var root = document.documentElement;
+  var reduced = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  /* the system theme can change at any moment (sunset, a toggle): cross-fade instead of snapping */
+  try {
+    var mq = matchMedia("(prefers-color-scheme: dark)"), t;
+    var onTheme = function () { if (reduced) return; root.classList.add("theme-shift"); clearTimeout(t); t = setTimeout(function () { root.classList.remove("theme-shift"); }, 520); };
+    if (mq.addEventListener) mq.addEventListener("change", onTheme); else if (mq.addListener) mq.addListener(onTheme);
+  } catch (_) {}
+  /* nav: one pill that glides to the link you point at and rests on the current page */
+  var nav = document.querySelector(".top .nav");
+  if (nav && !reduced && window.matchMedia("(hover: hover)").matches) {
+    var ink = document.createElement("span"); ink.className = "nav__ink"; ink.setAttribute("aria-hidden", "true"); nav.appendChild(ink); nav.classList.add("has-ink");
+    var cur = nav.querySelector('a[aria-current="page"]');
+    var go = function (a) { if (!a) { ink.style.opacity = "0"; return; } ink.style.width = a.offsetWidth + "px"; ink.style.transform = "translateX(" + a.offsetLeft + "px)"; ink.style.opacity = "1"; };
+    go(cur);
+    [].forEach.call(nav.querySelectorAll("a"), function (a) { a.addEventListener("mouseenter", function () { go(a); }); a.addEventListener("focus", function () { go(a); }); });
+    nav.addEventListener("mouseleave", function () { go(cur); });
+    window.addEventListener("resize", function () { go(cur); });
+  }
+  if (reduced) return;
+  /* grids arrive child by child */
+  [].forEach.call(document.querySelectorAll("[data-rise]"), function (el) {
+    var kids = el.children; if (kids.length < 3 || kids.length > 12) return;
+    if (!/layers|grid-|cards|flow|setgal|traction|proof|glance|engine|props|package-grid|team-rest|horizon__line|momentum__grid/.test(el.className)) return;
+    el.classList.add("rise-kids"); [].forEach.call(kids, function (k, i) { k.style.setProperty("--i", i); });
+  });
+  /* lazy images fade in when they arrive instead of popping */
+  [].forEach.call(document.querySelectorAll('img[loading="lazy"]'), function (img) {
+    if (img.complete) return;
+    img.classList.add("img-fade");
+    var done = function () { img.classList.remove("img-fade"); };
+    img.addEventListener("load", done, { once: true }); img.addEventListener("error", done, { once: true });
+  });
+})();

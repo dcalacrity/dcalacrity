@@ -54,7 +54,7 @@ co-author or contributor anywhere in this repository's history or on GitHub.
   (/work/, /interest), filmmakers (/filmmakers), investors (/investors). Keep
   the home page's "Start where you are" block pointing at those.
 - The Experience Machine is the goal and is in development. Never present it
-  (or splats, AI restyling, the reality switch, web/phone playback, Insights)
+  (or splats, restyling, the reality switch, web/phone playback, Insights)
   as finished. Live today: Pure Alacrity, Alacrity Player on Quest, Right Here
   Right Now!, Full-Stack shoots. Label everything else "in development".
 - The film claim is "the first live-action interactive VR film in the entire
@@ -76,3 +76,29 @@ co-author or contributor anywhere in this repository's history or on GitHub.
   game, anonymous donation makes it a million dollars, one dry winner, hidden
   cameras) but never spoil routes or endings. D.C Agwu's credit is Executive
   Producer & Experience Architect.
+- AI is a tool, not a marketing piece. Never sell a feature as "with AI"
+  ("change it with AI", "AI restyling"). Say what the person does: "change it
+  at will", "restyling", "virtual restaging". Mentioning AI as the problem
+  ("now AI can fake anything") is fine.
+- The vision, used on Home, Investors, Company and Press: "For over a century,
+  video only let us watch, and now AI can fake anything. D.C Alacrity is
+  building the machine that lets you step inside real environments, movies,
+  homes and workplaces, change the reality around you at will, and flip one
+  switch to prove what is actually real. The entire process is powered by our
+  own software, Pure Alacrity. Free access to Pure Alacrity unites media crews
+  everywhere into one workforce: pioneering movies you can play and walk
+  inside, capturing real places for businesses every day, and building the
+  single platform designed to run the entire industry's productions, crews
+  and money."
+
+## Theme and motion
+
+- The site follows the browser's light/dark setting (`prefers-color-scheme`).
+  Components use only semantic tokens (`--ground`, `--surface`, `--ink`,
+  `--ink-2`, `--line`, `--spark-text`, `--rgb-*` channels). Never hard-code a
+  colour in a component.
+- `.paper` emphasis bands are always the opposite of the page. Photos, plates,
+  heroes and screens stay dark in both themes: add new ones to the dark-scope
+  selector list at the top of `site.css`.
+- Motion uses `--ease`/`--spring` only and must respect
+  `prefers-reduced-motion`. Pages cross-fade with view transitions.
