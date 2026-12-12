@@ -501,3 +501,10 @@
     img.addEventListener("load", done, { once: true }); img.addEventListener("error", done, { once: true });
   });
 })();
+
+/* Clips loop silently; with reduced motion they wait for a tap. */
+(function () {
+  var mq = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)");
+  if (!mq || !mq.matches) return;
+  document.querySelectorAll("video[autoplay]").forEach(function (v) { v.removeAttribute("autoplay"); v.pause(); v.setAttribute("controls", ""); });
+})();
